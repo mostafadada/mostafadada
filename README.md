@@ -4,12 +4,15 @@
 
 **Tools:** Excel · SQL (MySQL) · Power BI · DAX · Python (pandas) · Power Automate
 
-## Featured project
+## Projects
 
 ### ✈️ [Airlines Analysis — Power BI](https://github.com/mostafadada/airlines-analysis)
 A 16-page interactive report on 12,188 airlines, 59,627 routes, 20,815 passenger reviews and 919 safety events. Star-schema model, 160+ DAX measures, a weighted airline health score with what-if weights, drillthrough and a data-quality page.
 
 [![Airlines Analysis](https://raw.githubusercontent.com/mostafadada/airlines-analysis/main/screenshots/02_executive_summary.png)](https://github.com/mostafadada/airlines-analysis)
+
+### 🛒 [Retail Sales & Inventory Analysis — SQL](https://github.com/mostafadada/retail-sales-inventory-sql)
+MySQL analysis of a 3-store convenience chain in Cairo: 63,353 receipts and 20,547 supplier orders. 15 business questions with CTEs and window functions: ABC analysis, dead stock, stock-out risk, supplier on-time scorecard and Ramadan shopping hours.
 
 ## Contact
 
